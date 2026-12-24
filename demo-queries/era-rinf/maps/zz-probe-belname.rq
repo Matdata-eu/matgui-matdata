@@ -1,5 +1,0 @@
-#+ name: PROBE bel ops multi name
-PREFIX era: <http://data.europa.eu/949/>
-PREFIX geo: <http://www.opengis.net/ont/geosparql#>
-PREFIX country: <http://publications.europa.eu/resource/authority/country/>
-SELECT ?op WHERE { ?op a era:OperationalPoint ; era:inCountry country:BEL ; era:opName ?n } GROUP BY ?op HAVING(COUNT(DISTINCT ?n) > 1)

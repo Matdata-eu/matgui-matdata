@@ -1,5 +1,0 @@
-#+ name: PROBE sample wkt
-PREFIX era: <http://data.europa.eu/949/>
-PREFIX geo: <http://www.opengis.net/ont/geosparql#>
-PREFIX country: <http://publications.europa.eu/resource/authority/country/>
-SELECT ?w WHERE { ?op a era:OperationalPoint ; era:inCountry country:BEL ; era:netReference/geo:hasGeometry/geo:asWKT ?w FILTER(CONTAINS(STR(?w), "4.3")) } LIMIT 1

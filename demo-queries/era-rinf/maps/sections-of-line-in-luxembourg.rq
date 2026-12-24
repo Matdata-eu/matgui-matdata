@@ -4,7 +4,7 @@ PREFIX era:  <http://data.europa.eu/949/>
 PREFIX geo:  <http://www.opengis.net/ont/geosparql#>
 PREFIX country: <http://publications.europa.eu/resource/authority/country/>
 
-SELECT ?sol ?from ?to ?length ?wkt WHERE {
+SELECT DISTINCT ?sol ?from ?to ?length ?wkt WHERE {
   ?sol a era:SectionOfLine ;
        era:inCountry country:LUX ;
        era:opStart ?start ;

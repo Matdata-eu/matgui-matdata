@@ -1,5 +1,0 @@
-#+ name: PROBE direct geometry
-PREFIX era: <http://data.europa.eu/949/>
-PREFIX geo: <http://www.opengis.net/ont/geosparql#>
-PREFIX country: <http://publications.europa.eu/resource/authority/country/>
-ASK { ?op a era:OperationalPoint ; era:inCountry country:BEL ; geo:hasGeometry/geo:asWKT ?w }

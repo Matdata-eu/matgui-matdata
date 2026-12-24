@@ -4,7 +4,7 @@ PREFIX era:  <http://data.europa.eu/949/>
 PREFIX geo:  <http://www.opengis.net/ont/geosparql#>
 PREFIX country: <http://publications.europa.eu/resource/authority/country/>
 
-SELECT ?op ?name ?wkt WHERE {
+SELECT DISTINCT ?op ?name ?wkt WHERE {
   ?op a era:OperationalPoint ;
       era:inCountry country:BEL ;
       era:opName ?name ;
