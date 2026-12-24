@@ -1,0 +1,5 @@
+#+ name: PROBE crs prefix
+PREFIX era: <http://data.europa.eu/949/>
+PREFIX geo: <http://www.opengis.net/ont/geosparql#>
+PREFIX country: <http://publications.europa.eu/resource/authority/country/>
+ASK { ?op a era:OperationalPoint ; era:inCountry country:BEL ; era:netReference/geo:hasGeometry/geo:asWKT ?w FILTER(STRSTARTS(STR(?w), "<")) }
